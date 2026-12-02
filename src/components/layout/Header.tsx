@@ -3,7 +3,7 @@ import Link from "next/link";
 
 import { navigation, navNumber } from "@/constants/navigation";
 import { contacts } from "@/data/contacts";
-import logo from "@/assets/images/logo-hairskull-light.png";
+import logo from "@/assets/images/logo-hairskull-light-inline.png";
 
 import Container from "./Container";
 import HeaderShell from "./HeaderShell";
@@ -19,8 +19,8 @@ export default function Header() {
               src={logo}
               alt="Hair Skull"
               preload
-              sizes="58px"
-              className="h-11 w-auto lg:h-[58px]"
+              sizes="(min-width: 1024px) 200px, 158px"
+              className="h-11 w-auto lg:h-14"
             />
           </Link>
 

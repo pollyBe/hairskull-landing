@@ -6,7 +6,7 @@ import { useEffect, useRef, useState } from "react";
 
 import { navigation, navNumber } from "@/constants/navigation";
 import { contacts } from "@/data/contacts";
-import logo from "@/assets/images/logo-hairskull-light.png";
+import logo from "@/assets/images/logo-hairskull-light-inline.png";
 
 const MENU_ID = "mobile-menu";
 
@@ -69,7 +69,7 @@ export default function MobileMenu() {
             <Image
               src={logo}
               alt="Hair Skull"
-              sizes="44px"
+              sizes="158px"
               className="h-11 w-auto"
             />
 
