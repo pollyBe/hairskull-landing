@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 import { master } from "@/data/master";
-import logo from "@/assets/images/logo-hairskull-gold.png";
+import logo from "@/assets/images/logo-hairskull-gold-inline.png";
 
 import Container from "./Container";
 
@@ -17,13 +17,13 @@ export default function Footer() {
           <Image
             src={logo}
             alt="Hair Skull"
-            sizes="58px"
-            className="h-16 w-auto"
+            sizes="172px"
+            className="h-12 w-auto"
           />
         </Link>
 
         <p className={monoClassName}>
-          {master.fullName} · {master.profession} · Преподаватель
+          {master.fullName} · Парикмахер · Человек искусства · Гений
         </p>
 
         <p className={monoClassName}>© {new Date().getFullYear()}</p>
