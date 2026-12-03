@@ -3,7 +3,7 @@ export const hero = {
   title: { line1: "Просто", line2Lead: "о ", line2Accent: "сложном" },
 
   note: "научишься видеть любую стрижку насквозь",
-  skullNote: ["форма головы —", "начало стрижки"],
+  skullNote: ["кость и волосы —", "на равных"],
 
   skullAlt: "Череп в профиль с надписью Hair Skull",
   skullFig: "ФИГ. 01 · ЧЕРЕП, ПРОФИЛЬ",

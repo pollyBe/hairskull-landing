@@ -19,12 +19,12 @@ export default function Header() {
               src={logo}
               alt="Hair Skull"
               preload
-              sizes="(min-width: 1024px) 200px, 158px"
-              className="h-11 w-auto lg:h-14"
+              sizes="(min-width: 1280px) 200px, 158px"
+              className="h-11 w-auto xl:h-14"
             />
           </Link>
 
-          <nav aria-label="Основная навигация" className="hidden lg:block">
+          <nav aria-label="Основная навигация" className="hidden xl:block">
             <ul className="flex items-center gap-8">
               {navigation.map((item, i) => (
                 <li key={item.href}>

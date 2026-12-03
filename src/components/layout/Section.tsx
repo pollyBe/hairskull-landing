@@ -18,7 +18,7 @@ export default function Section({
     <section
       className={cn(
         "border-t border-line",
-        contained && "py-18 lg:py-30",
+        contained && "py-12 lg:py-20",
         className,
       )}
       {...props}

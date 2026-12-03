@@ -7,6 +7,7 @@ import Section from "@/components/layout/Section";
 import Button from "@/components/ui/Button";
 import FadeIn from "@/components/ui/FadeIn";
 import FigCaption from "@/components/ui/FigCaption";
+import HandNote from "@/components/ui/HandNote";
 import SheetLabel from "@/components/ui/SheetLabel";
 import XrayOverlay from "@/components/ui/XrayOverlay";
 import { hairSkull, principles, xrayScheme } from "@/data/hair-skull";
@@ -28,6 +29,9 @@ export default function HairSkullMethodSection() {
             <span className="text-gold">{quoteAccent}</span>
             {quoteTail}
           </h2>
+          <p className="font-display text-[clamp(22px,1.9vw,30px)] leading-[1.25] text-text-muted">
+            {hairSkull.quoteNote}
+          </p>
         </div>
 
         <Button
@@ -60,7 +64,7 @@ export default function HairSkullMethodSection() {
             alt={xrayScheme.photoAlt}
             placeholder="blur"
             sizes="(min-width: 1440px) 660px, (min-width: 1024px) 46vw, 100vw"
-            className="size-full object-cover transition-opacity duration-500 group-hover:opacity-25 group-data-xray:opacity-25 motion-reduce:transition-none"
+            className="size-full object-cover transition-opacity duration-500 group-hover:opacity-0 group-data-xray:opacity-0 motion-reduce:transition-none"
           />
 
           <XrayOverlay
@@ -76,6 +80,34 @@ export default function HairSkullMethodSection() {
           <p className="text-[15px] leading-[1.8] font-light text-text-muted">
             {hairSkull.description}
           </p>
+        </div>
+      </FadeIn>
+
+      <FadeIn className="mt-16 lg:mt-20">
+        <h3 className="font-mono text-[13px] tracking-[0.06em] text-gold uppercase">
+          {hairSkull.outcomes.title}
+        </h3>
+
+        <ul className="mt-6 grid gap-8 lg:grid-cols-3 lg:gap-10">
+          {hairSkull.outcomes.items.map((item) => (
+            <li
+              key={item}
+              className="border-t border-line-3 pt-5 font-display text-[26px] leading-[1.2]"
+            >
+              {item}
+            </li>
+          ))}
+        </ul>
+
+        <div className="mt-12 flex flex-wrap items-center justify-between gap-8">
+          <HandNote className="max-w-[560px] text-[30px]">
+            {hairSkull.outcomes.note}
+          </HandNote>
+          <Button asChild>
+            <a href={hairSkull.outcomes.cta.href}>
+              {hairSkull.outcomes.cta.label}
+            </a>
+          </Button>
         </div>
       </FadeIn>
     </Section>

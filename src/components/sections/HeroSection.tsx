@@ -12,7 +12,7 @@ export default function HeroSection() {
   return (
     <section className="relative">
       <Container>
-        <div className="grid items-center pt-6 pb-18 min-[620px]:grid-cols-[3fr_2fr] lg:pb-20">
+        <div className="grid items-center pt-6 pb-12 min-[620px]:grid-cols-[3fr_2fr] lg:pb-14">
           <div className="relative z-10 flex flex-col items-center gap-7 py-6 text-center min-[620px]:items-start min-[620px]:text-left lg:py-10">
             <SheetLabel className="motion-safe:animate-enter">
               {hero.sheetLabel}
@@ -58,7 +58,7 @@ export default function HeroSection() {
               as="p"
               tone="text"
               rotate={4}
-              className="absolute top-10 right-0 text-[22px] min-[620px]:top-[120px] min-[620px]:text-[26px]"
+              className="absolute top-10 right-0 text-[22px] min-[620px]:top-0 min-[620px]:text-[26px] lg:top-14"
             >
               {hero.skullNote[0]}
               <br />

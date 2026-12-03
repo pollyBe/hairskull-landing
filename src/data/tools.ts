@@ -8,6 +8,16 @@ export const tools = {
   label: "Инструменты мастера",
   note: "мои инструменты",
   caption: "ФИГ. 05 · ДЕТАЛИ",
+  philosophy: [
+    {
+      term: "Ремесло",
+      text: " — это повторение. Пока техника не станет продолжением тебя",
+    },
+    {
+      term: "Искусство",
+      text: " — это то, что происходит, когда ты перестаёшь думать о технике",
+    },
+  ],
 };
 
 export const toolPhotos: { src: StaticImageData; alt: string }[] = [

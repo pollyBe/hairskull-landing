@@ -4,6 +4,7 @@ import type { XrayScheme } from "@/data/hair-skull";
 import { cn } from "@/lib/utils";
 
 import HandNote from "./HandNote";
+import SkullGlow from "./SkullGlow";
 
 interface XrayOverlayProps {
   scheme: XrayScheme;
@@ -18,23 +19,26 @@ export default function XrayOverlay({ scheme, className }: XrayOverlayProps) {
     <div
       aria-hidden
       className={cn(
-        "[container-type:size] pointer-events-none absolute inset-0 overflow-hidden bg-black",
+        "[container-type:size] pointer-events-none absolute inset-0 overflow-hidden",
         className,
       )}
     >
       <div
         className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"
         style={{
-          width: `max(100cqw, calc(100cqh * ${ratio}))`,
-          height: `max(100cqh, calc(100cqw / ${ratio}))`,
+          width: `min(90cqw, calc(90cqh * ${ratio}))`,
+          height: `min(90cqh, calc(90cqw / ${ratio}))`,
         }}
       >
+        <SkullGlow />
+
         <Image
           src={scheme.scheme}
           alt=""
           fill
+          loading="eager"
           sizes="(min-width: 1440px) 660px, (min-width: 1024px) 46vw, 100vw"
-          className="object-cover"
+          className="object-contain"
         />
 
         {(scheme.lines.length > 0 || scheme.points.length > 0) && (

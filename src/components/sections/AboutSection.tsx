@@ -1,6 +1,7 @@
 import Image from "next/image";
 
 import Section from "@/components/layout/Section";
+import StoryPanel from "@/components/sections/StoryPanel";
 import FadeIn from "@/components/ui/FadeIn";
 import OutlineNumber from "@/components/ui/OutlineNumber";
 import SheetLabel from "@/components/ui/SheetLabel";
@@ -43,9 +44,13 @@ export default function AboutSection() {
             {leadTail}
           </p>
 
-          <p className="text-base leading-[1.85] font-light text-text-muted">
-            {master.about.text}
-          </p>
+          <div className="flex flex-col gap-4 text-base leading-[1.85] font-light text-text-muted">
+            {master.about.paragraphs.map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
+            ))}
+          </div>
+
+          <StoryPanel />
 
           <ul className="border-t border-line-2">
             {aboutStats.map((item) => (

@@ -2,6 +2,7 @@ import Section from "@/components/layout/Section";
 import Button from "@/components/ui/Button";
 import EducationCard from "@/components/ui/EducationCard";
 import FadeIn from "@/components/ui/FadeIn";
+import HandNote from "@/components/ui/HandNote";
 import SheetLabel from "@/components/ui/SheetLabel";
 import { education, educationFormats } from "@/data/education";
 import { cn } from "@/lib/utils";
@@ -18,6 +19,10 @@ export default function EducationFormatsSection() {
           <p className="text-base leading-[1.85] font-light text-text-muted">
             {education.intro}
           </p>
+          <p className="font-display text-[clamp(24px,2vw,32px)] leading-[1.25]">
+            {education.approach}
+          </p>
+          <HandNote>{education.joke}</HandNote>
         </FadeIn>
 
         <FadeIn delay={0.15}>

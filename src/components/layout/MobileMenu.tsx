@@ -28,7 +28,7 @@ export default function MobileMenu() {
 
   // Close if the viewport grows to desktop while the menu is open
   useEffect(() => {
-    const mq = window.matchMedia("(min-width: 64rem)");
+    const mq = window.matchMedia("(min-width: 80rem)");
     const onChange = (e: MediaQueryListEvent) => {
       if (e.matches) dialogRef.current?.close();
     };
@@ -45,7 +45,7 @@ export default function MobileMenu() {
         aria-haspopup="dialog"
         aria-expanded={isOpen}
         aria-controls={MENU_ID}
-        className="-mr-2 flex size-11 items-center justify-center lg:hidden"
+        className="-mr-2 flex size-11 items-center justify-center xl:hidden"
       >
         {/* Inner 24px box so the short line aligns to the lines' edge, not the button's */}
         <span aria-hidden className="flex w-6 flex-col items-end gap-[5px]">
@@ -62,7 +62,7 @@ export default function MobileMenu() {
         onClose={() => setIsOpen(false)}
         // A click on the dialog element itself means a click on the backdrop
         onClick={(e) => e.target === e.currentTarget && close()}
-        className="mobile-menu border-l border-line bg-paper p-0 text-text"
+        className="side-panel w-72 border-l border-line bg-paper p-0 text-text"
       >
         <div className="flex h-full flex-col px-8 py-10">
           <div className="flex items-center justify-between">

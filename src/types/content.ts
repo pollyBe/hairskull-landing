@@ -16,6 +16,12 @@ export interface NavItem {
   href: string;
 }
 
+export interface StoryChapter {
+  title: string;
+  paragraphs: string[];
+  note?: string;
+}
+
 export interface Principle {
   number: string;
   title: string;

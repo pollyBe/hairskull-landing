@@ -1,6 +1,8 @@
 import Image from "next/image";
 
+import Container from "@/components/layout/Container";
 import Section from "@/components/layout/Section";
+import FadeIn from "@/components/ui/FadeIn";
 import FigCaption from "@/components/ui/FigCaption";
 import HandNote from "@/components/ui/HandNote";
 import { toolPhotos, tools } from "@/data/tools";
@@ -50,6 +52,20 @@ export default function ToolsSection() {
           </li>
         ))}
       </ul>
+
+      <Container className="py-10 lg:py-14">
+        <FadeIn className="grid gap-10 lg:grid-cols-2 lg:gap-16">
+          {tools.philosophy.map(({ term, text }) => (
+            <p
+              key={term}
+              className="font-display text-[clamp(26px,2.4vw,38px)] leading-[1.25]"
+            >
+              <em className="text-gold italic">{term}</em>
+              {text}
+            </p>
+          ))}
+        </FadeIn>
+      </Container>
     </Section>
   );
 }
