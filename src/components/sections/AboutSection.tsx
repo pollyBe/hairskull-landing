@@ -7,7 +7,7 @@ import OutlineNumber from "@/components/ui/OutlineNumber";
 import SheetLabel from "@/components/ui/SheetLabel";
 import { master } from "@/data/master";
 import { stats } from "@/data/stats";
-import portrait from "@/assets/images/about-portrait.jpg";
+import portrait from "@/assets/images/about-portrait.webp";
 
 const aboutStats = [stats.firstPlaces, stats.prizePlaces, stats.academies];
 

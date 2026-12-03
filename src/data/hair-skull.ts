@@ -1,8 +1,8 @@
 import type { StaticImageData } from "next/image";
 
 import type { Principle } from "@/types/content";
-import xrayPhoto from "@/assets/images/method-xray-photo.jpg";
-import xrayIllustration from "@/assets/images/method-xray-scheme.png";
+import xrayPhoto from "@/assets/images/method-xray-photo.webp";
+import xrayIllustration from "@/assets/images/method-xray-scheme.webp";
 
 export const hairSkull = {
   sheetLabel: "ЛИСТ 03 — МЕТОДИКА",

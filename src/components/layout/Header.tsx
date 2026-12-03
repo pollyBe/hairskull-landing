@@ -3,7 +3,7 @@ import Link from "next/link";
 
 import { navigation, navNumber } from "@/constants/navigation";
 import { contacts } from "@/data/contacts";
-import logo from "@/assets/images/logo-hairskull-light-inline.png";
+import logo from "@/assets/images/logo-hairskull-light-inline.webp";
 
 import Container from "./Container";
 import HeaderShell from "./HeaderShell";

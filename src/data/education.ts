@@ -1,6 +1,6 @@
 import type { EducationFormat, EducationOption } from "@/types/content";
-import eduGroup from "@/assets/images/edu-group.jpg";
-import eduIndividual from "@/assets/images/edu-individual.jpg";
+import eduGroup from "@/assets/images/edu-group.webp";
+import eduIndividual from "@/assets/images/edu-individual.webp";
 
 export const education = {
   sheetLabel: "ЛИСТ 05 — ОБУЧЕНИЕ",

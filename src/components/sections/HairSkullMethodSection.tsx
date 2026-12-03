@@ -14,8 +14,14 @@ import { hairSkull, principles, xrayScheme } from "@/data/hair-skull";
 import { cn } from "@/lib/utils";
 import type { Principle } from "@/types/content";
 
+// Below xl, and on any touch screen, the picture itself toggles the scheme;
+// from xl up a mouse reveals it on hover instead.
+const TAP_QUERY = "(max-width: 79.99rem), (hover: none)";
+
 export default function HairSkullMethodSection() {
   const [pinned, setPinned] = useState(false);
+  // The photo stays until the skull has loaded
+  const [ready, setReady] = useState(false);
   const [quoteLead, quoteAccent, quoteTail] = hairSkull.quote;
   const [anatomy, adaptation, simplicity] = principles;
 
@@ -56,20 +62,25 @@ export default function HairSkullMethodSection() {
 
         <figure
           id="method-xray"
-          data-xray={pinned || undefined}
-          className="group relative order-first h-[520px] min-w-0 overflow-hidden lg:order-none lg:h-[720px]"
+          data-ready={ready || undefined}
+          data-xray={(pinned && ready) || undefined}
+          onClick={() => {
+            if (window.matchMedia(TAP_QUERY).matches) setPinned((v) => !v);
+          }}
+          className="group relative order-first h-[520px] min-w-0 cursor-pointer overflow-hidden lg:order-none lg:h-[720px] xl:cursor-auto"
         >
           <Image
             src={xrayScheme.photo}
             alt={xrayScheme.photoAlt}
             placeholder="blur"
             sizes="(min-width: 1440px) 660px, (min-width: 1024px) 46vw, 100vw"
-            className="size-full object-cover transition-opacity duration-500 group-hover:opacity-0 group-data-xray:opacity-0 motion-reduce:transition-none"
+            className="size-full object-cover transition-opacity duration-500 group-data-xray:opacity-0 motion-reduce:transition-none xl:group-data-ready:group-hover:opacity-0"
           />
 
           <XrayOverlay
             scheme={xrayScheme}
-            className="opacity-0 transition-opacity duration-500 group-hover:opacity-100 group-data-xray:opacity-100 motion-reduce:transition-none"
+            onReady={setReady}
+            className="opacity-0 transition-opacity duration-500 group-data-xray:opacity-100 motion-reduce:transition-none xl:group-data-ready:group-hover:opacity-100"
           />
 
           <FigCaption>{xrayScheme.caption}</FigCaption>

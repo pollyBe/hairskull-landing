@@ -1,8 +1,8 @@
 import type { StaticImageData } from "next/image";
 
-import toolsBlade from "@/assets/images/tools-blade.jpg";
-import toolsClippers from "@/assets/images/tools-clippers.jpg";
-import toolsScissors from "@/assets/images/tools-scissors.jpg";
+import toolsBlade from "@/assets/images/tools-blade.webp";
+import toolsClippers from "@/assets/images/tools-clippers.webp";
+import toolsScissors from "@/assets/images/tools-scissors.webp";
 
 export const tools = {
   label: "Инструменты мастера",

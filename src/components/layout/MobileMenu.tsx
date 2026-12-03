@@ -6,7 +6,7 @@ import { useEffect, useRef, useState } from "react";
 
 import { navigation, navNumber } from "@/constants/navigation";
 import { contacts } from "@/data/contacts";
-import logo from "@/assets/images/logo-hairskull-light-inline.png";
+import logo from "@/assets/images/logo-hairskull-light-inline.webp";
 
 const MENU_ID = "mobile-menu";
 

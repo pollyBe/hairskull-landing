@@ -8,10 +8,16 @@ import SkullGlow from "./SkullGlow";
 
 interface XrayOverlayProps {
   scheme: XrayScheme;
+  /** Called with true once the scheme image has actually loaded */
+  onReady: (ready: boolean) => void;
   className?: string;
 }
 
-export default function XrayOverlay({ scheme, className }: XrayOverlayProps) {
+export default function XrayOverlay({
+  scheme,
+  onReady,
+  className,
+}: XrayOverlayProps) {
   const { width, height } = scheme.scheme;
   const ratio = width / height;
 
@@ -37,7 +43,10 @@ export default function XrayOverlay({ scheme, className }: XrayOverlayProps) {
           alt=""
           fill
           loading="eager"
-          sizes="(min-width: 1440px) 660px, (min-width: 1024px) 46vw, 100vw"
+          // onLoad also fires for images that failed before hydration
+          onLoad={(e) => onReady(e.currentTarget.naturalWidth > 0)}
+          // Served as a ready-made WebP, without the image optimizer
+          unoptimized
           className="object-contain"
         />
 

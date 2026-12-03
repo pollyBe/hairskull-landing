@@ -1,7 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" fill="#080808"/>
-  <rect x="2" y="2" width="60" height="60" fill="none" stroke="#c9a84c" stroke-width="2"/>
-  <rect x="18" y="16" width="5" height="32" fill="#c9a84c"/>
-  <rect x="41" y="16" width="5" height="32" fill="#c9a84c"/>
-  <rect x="18" y="30" width="28" height="4" fill="#c9a84c"/>
+  <rect width="64" height="64" rx="12" fill="#050505" />
+  <path
+    fill="#c9a84c"
+    d="M34 7C20 7 10 16 9.500 28.500L10 32L7 38.500L10.500 40.500L9.500 44L10.500 47L10 50L12 57Q13 59.500 16 59L30 55.500Q33.500 54.500 34 50.500L34.500 46H45C52 44 56.500 36 56.500 28C56.500 15.500 47 7 34 7Z"
+  />
+  <g fill="#050505">
+    <path d="M12.500 28.500Q18 26.500 21.500 30.500Q22.500 37 18 38.500Q13 37.500 12.500 28.500Z" />
+    <path d="M10 46.500H24.500V49H10Z" />
+    <path d="M26.500 37.500Q31.500 36 33.500 39.500Q33 43.500 29.500 43.500Q26.500 42 26.500 37.500Z" />
+  </g>
 </svg>

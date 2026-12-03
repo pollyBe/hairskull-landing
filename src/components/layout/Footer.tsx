@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 import { master } from "@/data/master";
-import logo from "@/assets/images/logo-hairskull-gold-inline.png";
+import logo from "@/assets/images/logo-hairskull-gold-inline.webp";
 
 import Container from "./Container";
 

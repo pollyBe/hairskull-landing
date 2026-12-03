@@ -5,7 +5,7 @@ import Button from "@/components/ui/Button";
 import HandNote from "@/components/ui/HandNote";
 import SheetLabel from "@/components/ui/SheetLabel";
 import { hero } from "@/data/hero";
-import heroSkull from "@/assets/images/hero-skull.png";
+import heroSkull from "@/assets/images/hero-skull.webp";
 
 // Entrance animations are pure CSS (motion-safe:animate-*), so this stays a Server Component
 export default function HeroSection() {
